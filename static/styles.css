@@ -1,0 +1,14 @@
+body { font-family: Arial, sans-serif; background: #efefef; margin: 0; padding: 30px; }
+.menu { display: flex; gap: 20px; justify-content: center; margin-top: 80px; }
+.boton { width: 150px; height: 150px; display: flex; align-items: center; justify-content: center;
+         color: white; text-decoration: none; font-family: "Times New Roman", serif; font-size: 18px; }
+.morado { background: #ae0cb0; }
+.verde { background: #8cc920; }
+.tarjeta { background: white; max-width: 550px; margin: 0 auto; padding: 20px 30px 30px;
+           border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,.15); }
+h1 { text-align: center; color: #333; }
+label { display: block; text-align: center; color: #555; margin-top: 12px; }
+input { width: 100%; padding: 10px; margin-top: 6px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+.centro { text-align: center; margin-top: 18px; }
+button { background: #007bff; color: white; border: none; padding: 10px 20px; border-radius: 4px; font-weight: bold; cursor: pointer; }
+.resultado p { margin: 12px 0 0; }
